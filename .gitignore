@@ -45,3 +45,9 @@ next-env.d.ts
 screenhoot refrensi web/
 *.mov
 Perekaman*
+
+!.env.example
+*.log
+coverage/
+/.playwright/
+/*-design/
